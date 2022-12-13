@@ -94,9 +94,9 @@
 </table>
 
 ## 📒 문서
-+ [🌈 Figma 초기 화면 설계](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
-+ [✨ Figma 화면 디자인](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1)
-+ [😎 API 설계](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84) 
+#### [🌈 Figma 초기 화면 설계](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42gg?node-id=0%3A1)
+#### [✨ Figma 화면 디자인](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1)
+#### [😎 API 설계](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84) 
 
 
 ## 📱기술 스택
