@@ -138,4 +138,5 @@
 <br/>
 <br/>
 
-## 결과 보고서
+## 📊 결과
+#### [12월 soft wave 결과보고서](https://github.com/42organization/42gg_softwave/wiki/12월-soft-wave-결과-보고서)
